@@ -1,0 +1,4 @@
+[
+  {"id":1,"title":"AI Attendance System","tech":"Python, OpenCV","price":2999},
+  {"id":2,"title":"Crowd Monitoring YOLO","tech":"YOLOv8","price":3999}
+]

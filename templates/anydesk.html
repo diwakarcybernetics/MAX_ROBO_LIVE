@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AnyDesk</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<section>
+  <h2 class="section-title">AnyDesk Details</h2>
+  <form>
+    <input id="anydesk" placeholder="AnyDesk ID">
+    <button type="button" class="btn" onclick="submitOrder()">Submit</button>
+  </form>
+</section>
+
+<script>
+function submitOrder(){
+  fetch("/api/order",{
+    method:"POST",
+    headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({anydesk:anydesk.value})
+  });
+  alert("Order Submitted Successfully");
+}
+</script>
+
+</body>
+</html>

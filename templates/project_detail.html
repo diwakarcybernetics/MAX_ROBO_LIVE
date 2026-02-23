@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>{{ project.title }}</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<header>
+  <img src="/static/assets/logo.png">
+</header>
+
+<section>
+  <div class="card" style="max-width:420px;margin:auto;">
+    <h3>{{ project.title }}</h3>
+    <p>{{ project.tech }}</p>
+    <b>₹{{ project.price }}</b><br><br>
+    <a class="btn" href="/checkout/{{ project.id }}">Buy Now</a>
+  </div>
+</section>
+
+<footer>© 2026 MAX ROBO</footer>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<section>
+  <h2 class="section-title">Admin Dashboard</h2>
+  <a class="btn" href="/logout">Logout</a>
+
+  {% for o in orders %}
+    <div class="card" style="max-width:500px;margin:15px auto;">
+      {{ o }}
+    </div>
+  {% endfor %}
+</section>
+
+</body>
+</html>
